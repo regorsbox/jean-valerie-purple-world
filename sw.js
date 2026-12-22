@@ -1,4 +1,4 @@
-const CACHE='jean-purple-world-v9-meetbts1-localportraits-v10-kprofiles-profiles-v11';const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png','./army-bomb.jpg'
+const CACHE='jean-purple-world-v9-meetbts1-localportraits-v10-kprofiles-profiles-v11-jimin-book-v11';const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png','./army-bomb.jpg'
   './assets/members/rm.jpg',
   './assets/members/jin.jpg',
   './assets/members/suga.jpg',
