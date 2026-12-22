@@ -1,0 +1,23 @@
+# Jean Valerie’s Purple World — V9
+
+## Deploying to GitHub Pages
+
+1. Download and extract `Jean-Valerie-Purple-World-V9.zip`.
+2. Open the GitHub repository that currently hosts Jean Valerie’s Purple World.
+3. Upload the contents of the extracted folder to the repository root (the folder containing `index.html`).
+4. Commit the changes to the branch/folder configured for GitHub Pages.
+5. Open the published GitHub Pages URL and refresh the page. If an older version is cached, close the installed PWA/browser tab and reopen it; V9 uses a new service-worker cache name.
+
+## Using the site
+
+- Enter PIN: `0914`.
+- From Home, open either **Jimin’s Music Room** or **BTS Music Room**.
+- Both music rooms provide YouTube and Spotify links. Some links intentionally open the platform’s official search page when a verified direct song URL was not available.
+- The lightstick, quiz, scrapbook, love letters, settings, and other personalized sections remain in the app.
+
+## Notes
+
+- This is a fan-made personal project and is not affiliated with BTS, HYBE, or BIGHIT MUSIC.
+- Scrapbook photos, letters, and settings are stored locally in the browser and do not automatically sync between devices.
+- The PIN is a simple screen lock, not strong security.
+- Music availability and regional access can vary by platform and country.
